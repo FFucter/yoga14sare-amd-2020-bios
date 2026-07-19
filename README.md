@@ -1,0 +1,1 @@
+# yoga14sare-amd-2020-bios
